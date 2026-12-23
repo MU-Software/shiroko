@@ -10,7 +10,7 @@ package = false
 
 [dependency-groups]
 tools = [
-    "fonttools==4.60.1",
+    "fonttools==4.60.2",
     "freetype-py==2.5.1",
     "uharfbuzz==0.51.1",
     "pillow==11.3.0",
